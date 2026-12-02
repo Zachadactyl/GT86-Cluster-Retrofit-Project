@@ -1,2 +1,4 @@
 # GT86-Cluster-Retrofit-Project
-A repository of all information on how to retrofit a 2017+ instrument clkuster from a BRZ/86 into a 2013-2016 FR-S/BRZ/86 with full functionality
+A repository of all information on how to retrofit a 2017+ instrument cluster from a BRZ/86 into a 2013-2016 FR-S/BRZ/86 with full functionality
+
+An open-source automotive hardware interface and custom 3D-printed switch console designed to retrofit a 2017+ Toyota 86 digital LCD instrument cluster into a first-generation Scion FR-S/GT86. Because earlier models lack steering-wheel menu controls and updated cluster calibration profiles, this project combines a custom KiCad PCB, a microcontroller (Arduino/RP2040), an OEM-fit 3D-printed switch blank housing with tactile navigation buttons, and an onboard SOIC-8 SPI/Microwire EEPROM interface. I am building this to bridge the hardware gap between older and newer 86-platform interiors while creating a clean, plug-and-play controller for LCD menu navigation, shift-indicator configuration, and cluster parameter tuning that maintains an OEM+ look in the car.
