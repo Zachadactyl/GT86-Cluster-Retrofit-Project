@@ -1,0 +1,19 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Custom PCB,PCB,5,,10.00,,JLCPCB,Grant,"Unkown estimate yet, likely under $10 for 5 as they will be smaller than 50x50mm"
+5-position Joystick Switch,Part,2,0.27,0.54,https://www.lcsc.com/product-detail/C2858290.html,LCSC,Grant,
+SMT Switch,Part,20,0.0395,0.79,https://www.lcsc.com/product-detail/C39832242.html?s_z=n_q_C39832242&globalKeyword=C39832242,LCSC,Grant,
+90d 3-pin Connector - Female,Part,10,0.082,0.82,https://www.lcsc.com/product-detail/C157928.html?s_z=n_q_C157928&globalKeyword=C157928,LCSC,Grant,
+90d 3-pin Connector - Male,Part,20,0.029,0.58,https://www.lcsc.com/product-detail/C144402.html?s_z=n_q_C144402&globalKeyword=C144402,LCSC,Grant,
+330Ω Resistor,Part,100,0.0045,0.45,https://www.lcsc.com/product-detail/C17630.html?s_z=n_q_C17630&globalKeyword=C17630,LCSC,Grant,
+1kΩ Resistor,Part,100,0.0028,0.28,https://www.lcsc.com/product-detail/C17513.html?s_z=n_q_C17513&globalKeyword=C17513,LCSC,Grant,
+3.24kΩ Resistor,Part,100,0.0034,0.34,https://www.lcsc.com/product-detail/C17609.html?s_z=n_q_C17609&globalKeyword=C17609,LCSC,Grant,
+100kΩ Resistor,Part,100,0.0028,0.28,https://www.lcsc.com/product-detail/C17407.html?s_z=n_q_C17407&globalKeyword=C17407,LCSC,Grant,
+Automotive Interconnects,Part,20,0.0395,0.79,https://www.lcsc.com/product-detail/C392746.html?s_z=n_q_7116-4415-02,LCSC,Grant,Likely the metal pins needed to interface with the factory connector
+3-pin Connector Pins,Part,100,0.0116,1.16,https://www.lcsc.com/product-detail/C140573.html?s_z=n_q_SXH-001T-P0.6,LCSC,Grant,
+SEED XIAO RP2040,Part,1,,,,,Already own,
+LCSC Shipping,Shipping,1,,10.09,,LCSC,Grant,
+LCSC Handling Fee,Tax or fee,1,,3.00,,,Grant,
+SOIC8 SOP8 Test Clip,Part,1,6.99,6.99,https://www.amazon.com/SOIC8-EEPROM-Circuit-Programming-Adapters/dp/B0D9RYZHBT?dib=eyJ2IjoiMSJ9.Pua1zunA2Qf2HmReCM8FmdFw5M2srtIs0kqcbQJT00VzTkMGw29V3h2sTzhjvor7rnXgeNusLSCkN6innQ4Sksw0EgdlQ1Z66C5UaBXAxQvEn_Q2TwIaYgIiuOSpSdAU_bOUrl2EOruQzd4JNB3XBYmbQrdwtONBAnonnDezhhRv3HLw68Q1cVM43dqiytmWRfyftD3b0TC9r40VP5Ib0B_nIRH5Tefg1oDSdn3eXcE.fKAtbx7FSQyB2-U199iNrAkHLaquZUmlGbcWIagC_Io&dib_tag=se&keywords=SOIC8+SOP8+test+clip+EEPROM&qid=1796165974&sr=8-3,Amazon,Grant,
+Button Housing,3D printed,1,,,,Unknown,Grant,"Unknown yet, but I have a 3D printer I can use"
+22 AWG Wire,Part,1,,,,,Already own,Wire to connect buttons to cluster
+Total,,,,36.11,,,,
